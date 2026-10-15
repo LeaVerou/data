@@ -1,8 +1,7 @@
 
 export default {
 	is_post (data) {
-		return (data.blogs?.some(blog => data.tags?.includes(blog)) ?? false)
-			&& (data.page.inputPath?.endsWith("/index.md") ?? false);
+		return data.taxonomy.blogs.includes(data.siteArea) && data.tags?.includes(data.siteArea);
 	},
 
 	oldURL (data) {

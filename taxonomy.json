@@ -1,0 +1,32 @@
+{
+	"blogs": ["blog", "pensieve"],
+	"tag_aliases": {
+		"accessibiity": "a11y",
+		"conferences": "speaking",
+		"css3": "css",
+		"css3-animations": "css-animations",
+		"css3-colors": "css-color",
+		"css3-gradients": "css-images",
+		"css3-properties": "css-properties",
+		"css3-values": "css-values",
+		"css3-selectors": "selectors",
+		"css3-transforms": "css-transforms",
+		"css3-transitions": "css-transitions",
+		"ecmascript": "es",
+		"javascript": "js",
+		"utf8": "unicode"
+	},
+	"tag_names": {
+		"0-to-1": "0 → 1",
+		"contrast-ratio-com": "contrast-ratio.com",
+		"csswg": "CSS WG",
+		"css-om": "CSS OM",
+		"html5-1": "HTML5.1",
+		"background-attachment": true,
+		"box-shadow": true,
+		"border-radius": true,
+		"css-backgrounds": "CSS Backgrounds & Borders",
+		"product-led-growth": "Product-Led Growth",
+		"utf8": "UTF-8"
+	}
+}
