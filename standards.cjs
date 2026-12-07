@@ -3,12 +3,14 @@ const proposals = [
 	{
 		id: "relaxed-css-nesting",
 		title: "Relaxed CSS Nesting Syntax",
+		roles: ["reshaped"],
 		description: `Drove several milestones to progressively refine and simplify the syntax in a way that prioritizes user needs
 		by reducing boilerplate and thus inreasing efficiency, readability, and reducing error-proneness.`,
 		status: "shipped-baseline",
 		parts: [
 			{
 				title: "Interim syntax",
+				roles: ["reshaped"],
 				status: "superseded",
 				description: `
 				This was a proposal for a simplified CSS nesting syntax
@@ -49,6 +51,7 @@ const proposals = [
 			},
 			{
 				title: "North Star CSS Nesting Syntax",
+				roles: ["reshaped"],
 				description: `This was the ideal syntax where the nesting selector (\`&\`) is only needed to express user intent,
 				and never for technical reasons.
 				We knew all along that this was the ideal syntax, but for many years it was considered infeasible.`,
@@ -99,6 +102,7 @@ const proposals = [
 	},
 	{
 		title: "Relative Colors (RCS)",
+		roles: ["originated", "specced"],
 		description: `Adds the capability of creating new colors by tweaking the components of existing colors in any color space,
 		to facilitate dynamic design systems that generate several hues and tints from a few input colors.`,
 		milestones: [
@@ -151,6 +155,7 @@ const proposals = [
 	},
 	{
 		title: "Conical gradients",
+		roles: ["originated", "specced"],
 		description: `Conical gradients are a type of gradient that allows for smooth color transitions around a center point.
 
 		Possibly my earliest proposal that actually got implemented in browsers.`,
@@ -200,6 +205,7 @@ const proposals = [
 	{
 		id: "where",
 		title: "Decouple selector logic from specificity (\`:where()\`)",
+		roles: ["originated"],
 		description: `
 			Traditionally, CSS included a heuristic that inferred selector importance from its querying logic.
 			Often this inference was wrong, and authors had little recourse, giving rise to patterns like [BEM](http://getbem.com/)
@@ -245,6 +251,7 @@ const proposals = [
 	},
 	{
 		title: "CSS Trigonometric functions",
+		roles: ["originated"],
 		description: `Adds trigonometric functions to CSS, to facilitate the creation of complex shapes and animations.`,
 		milestones: [
 			{
@@ -285,6 +292,7 @@ const proposals = [
 	},
 	{
 		title: "Auto-size text fields and dropdowns",
+		roles: ["reshaped"],
 		description: `A way to specify that form elements should be sized by their input value.
 		This is a big pain point for authors, as it is very commonly needed
 		and quite tricky to implement manually.`,
@@ -326,6 +334,7 @@ const proposals = [
 		id: "in-space",
 		status: "shipped-baseline",
 		title: "CSS-wide syntax for color interpolation",
+		roles: ["originated", "specced"],
 		description: `Defined the syntax used across CSS to specify how color interpolate.
 		It is currently used in \`color-mix()\` and gradients, and soon in transitions, animations, and more.`,
 		tags: ["Color"],
@@ -362,6 +371,7 @@ const proposals = [
 	// },
 	{
 		title: "`caret-color`",
+		roles: ["originated"],
 		description: "`caret-color` is a property that allows authors to customize the color of the text input caret.",
 		milestones: [
 			{
@@ -396,6 +406,7 @@ const proposals = [
 	},
 	{
 		title: "Relaxed `box-shadow` syntax",
+		roles: ["originated"],
 		status: "shipped-baseline",
 		description: `One of my first web standards proposals.
 		Relaxed the syntax of \`box-shadow\` to minimize author errors.
@@ -411,6 +422,7 @@ const proposals = [
 	},
 	{
 		title: "Color API",
+		roles: ["originated", "specced"],
 		description: `A proposal for a \`Color\` object API for the web platform.
 		The purpose is twofold: to give APIs a way to represent color inputs and outputs that does not depend on strings, and to give authors a way to manipulate colors.`,
 		tags: ["JS", "Color"],
@@ -435,6 +447,7 @@ const proposals = [
 	},
 	{
 		title: "`contrast-color()` MVP",
+		roles: ["reshaped", "specced"],
 		description: `Automatically generating contrasting colors is a big author pain point, but discussusions around fleshing out a full \`contrast-color()\` function were taking too long.
 		I proposed an MVP that would cover the most common use cases, and got it accepted.
 		While I did not initially propose \`contrast-color()\`, I drove aggressively reducing scope to facilitate shipping an MVP that would cover >80% of use cases.`,
@@ -481,6 +494,7 @@ const proposals = [
 	{
 		id: "if-mvp",
 		title: "Inline `if()` MVP",
+		roles: ["originated"],
 		description: "An inline `if()` function that will allow branching based on custom property values, media queries, and supports conditions, on the element itself, allowing web components to implement higher level CSS properties.",
 		tags: ["MVP", "Web Components"],
 		milestones: [
@@ -515,6 +529,7 @@ const proposals = [
 	},
 	{
 		title: "Simplified `:local-link`",
+		roles: ["reshaped"],
 		description: `This addresses the common author pain point of styling links to the current page (e.g. in a navigation menu)
 		in a different way.
 		It built on an existing proposal that had been removed,
@@ -540,6 +555,7 @@ const proposals = [
 	},
 	{
 		title: "Continuous image borders",
+		roles: ["originated"],
 		description: `Address a common pain point by adding a \`border-area\` keyword to \`background-clip\``,
 		milestones: [
 			{
@@ -574,6 +590,7 @@ const proposals = [
 	},
 	{
 		title: "Polygon rounding",
+		roles: ["originated"],
 		description: `This proposal allows authors to add rounding to arbitrary polygon shapes, addressing a common pain point that previously required pre-generated images`,
 		milestones: [
 			{
@@ -596,6 +613,7 @@ const proposals = [
 	},
 	{
 		title: "Value clamping in one direction",
+		roles: ["originated"],
 		description: "…by allowing `none` values for `clamp()`",
 		tags: ["Minor feature"],
 		milestones: [
@@ -619,6 +637,7 @@ const proposals = [
 	},
 	{
 		title: "Multi-color borders via `stripes()`",
+		roles: ["originated"],
 		description: `This is a reusable primitive that was designed to allow borders of multiple colors,
 		something that was requested by accessiblity groups.`,
 		milestones: [
@@ -641,6 +660,7 @@ const proposals = [
 	},
 	{
 		title: "Tooltip styling (`::tooltip`)",
+		roles: ["originated"],
 		description: `Styling tooltips in a custom way is a huge author pain point.
 		Since browser-generated tooltips cannot be styled, authors end up having to recreate the tooltip functionality entirely from scratch,
 		with significantly worse DX and accessibility.
@@ -660,6 +680,7 @@ const proposals = [
 	},
 	{
 		title: "Reading parent values of arbitrary CSS properties via `inherit()`",
+		roles: ["originated"],
 		description: `Allow authors to read arbitary properties from their parent and use them in calculations, solving several diverse use cases at once.`,
 		tags: ["Web Components"],
 		milestones: [
@@ -689,6 +710,7 @@ const proposals = [
 	},
 	{
 		title: "`@image`",
+		roles: ["originated"],
 		description: `A new at-rule to define and manipulate images in CSS, solving several image-related pain points at once.`,
 		milestones: [
 			{
@@ -705,6 +727,7 @@ const proposals = [
 	},
 	{
 		title: "`color-extract()`",
+		roles: ["originated"],
 		description: `A function to extract individual color components (e.g. lightness) from an arbitrary CSS color, facilitating the creation of dynamic design systems.`,
 		tags: ["Color"],
 		milestones: [
@@ -722,6 +745,7 @@ const proposals = [
 	},
 	{
 		title: "Conditionless container queries",
+		roles: ["originated"],
 		description: `Make the query part of container queries optional.`,
 		tags: ["Minor feature"],
 		milestones: [
@@ -758,6 +782,7 @@ const proposals = [
 	{
 		id: "var-groups",
 		title: "CSS Variable Groups",
+		roles: ["originated"],
 		tags: ["Design systems", "Web Components", "Color"],
 		description: `A way to group related variables and pass them around, to make it less painful to write CSS for design systems and to integrate third-party components.`,
 		milestones: [
@@ -771,6 +796,7 @@ const proposals = [
 	{
 		id: "color-scale",
 		title: "CSS Color Scales",
+		roles: ["originated"],
 		tags: ["Design systems", "Color"],
 		description: `A way to define continuous color scales in CSS and pick arbitrary colors on them, to facilitate the creation of dynamic design systems.`,
 		milestones: [
@@ -784,6 +810,7 @@ const proposals = [
 	{
 		id: "element-refs",
 		title: "Improve DX of element reference attributes by allowing relative references instead of only ids",
+		roles: ["originated"],
 		description: `An attempt to improve usability of HTML across several APIs by improving the ergonomics of how an element can reference another.`,
 		tags: ["HTML", "Web Components", "a11y"],
 		milestones: [
@@ -797,6 +824,7 @@ const proposals = [
 	{
 		id: "custom-attributes",
 		title: "Custom attributes",
+		roles: ["originated"],
 		description: "An ambitious attempt to solve several web components pain points at once",
 		tags: ["Web Components"],
 		milestones: [
@@ -816,6 +844,7 @@ const proposals = [
 	{
 		id: "accent-color",
 		title: "Accessing the `accent-color` value",
+		roles: ["originated"],
 		description: "A way for authors to have access to `accent-color` value in their CSS.",
 		tags: ["Color"],
 		milestones: [
@@ -834,6 +863,7 @@ const proposals = [
 	{
 		id: "color-math",
 		title: "Color math involving more than one color",
+		roles: ["originated"],
 		description:
 			"An attempt to address use cases that require doing math on components from more than one color.",
 		tags: ["Color"],
@@ -853,6 +883,7 @@ const proposals = [
 	{
 		id: "class-prefix",
 		title: "Class prefix selectors (`.prefix-*`)",
+		roles: ["originated"],
 		description: "A way to match classes by a hyphen-separated prefix, e.g. `.bi-*`. Styling what a family of utility or icon classes has in common is a common pain point, currently requiring enumerating every class, a second “base” class, or fragile attribute selectors.",
 		tags: ["Selectors"],
 		milestones: [
@@ -877,6 +908,7 @@ const proposals = [
 	{
 		id: "multiple-pseudos",
 		title: "Multiple `::before`/`::after` pseudo-elements",
+		roles: ["originated"],
 		description:
 			"Addresses a long-standing composability failure where `::before` and `::after` are a shared resource that different sources of styling (components, design systems, themes, the UA) need to compete for. Proposes parametrized pseudo-elements keyed by `<ident>` (e.g. `::before(icon)`) to enable multiple generated content pseudos per element without collisions.",
 		tags: ["Web Components"],
@@ -891,6 +923,7 @@ const proposals = [
 	{
 		id: "revert-rule",
 		title: "Rule-level cascade reverting (`!revertable`, later `revert-rule`)",
+		roles: ["reshaped"],
 		description:
 			"A way for a declaration to opt out of the cascade and fall back to the value from the previous matching rule, similar to how `revert-layer` works for cascade layers. JaneOri first raised the need in 2020, as an `ignore` CSS-wide keyword. In 2024 I distilled that discussion into a distinct `!revertable` flag proposal and drove it through the WG; after iterating, we resolved on a `revert-rule` CSS-wide keyword instead, which is closer to Jane’s original idea. This is especially useful with `if()` to make an entire declaration conditional and can be used as a low-level primitive for later block conditionals.",
 		tags: ["Design systems", "Web Components"],
