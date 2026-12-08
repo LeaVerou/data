@@ -1,5 +1,9 @@
 
 export default {
+	is_post (data) {
+		return data.blogs.includes(data.siteArea) && data.tags?.includes(data.siteArea);
+	},
+
 	oldURL (data) {
 
 		let {site, page} = data;
